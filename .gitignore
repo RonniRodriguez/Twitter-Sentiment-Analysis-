@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.DS_Store
+.cache/
+.pytest_cache/
+.streamlit/
+env/
+*.log
+*.sqlite
+*.db
+
